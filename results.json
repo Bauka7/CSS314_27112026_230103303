@@ -1,0 +1,207 @@
+{
+  "student_id": 230103303,
+  "hardware": {
+    "CPU_Model": "Intel Core i5-11400H",
+    "P_phys": 6,
+    "P_log": 12,
+    "CacheLine_B": 64,
+    "L1d_KB": 288,
+    "L2_KB": 7680,
+    "L3_KB": 12288
+  },
+  "metrics": {
+    "PHASE0": {
+      "mean_latency_ns": 117.37180868590434,
+      "p99_jitter_ns": 400,
+      "calls": 2000000,
+      "state": 682365363735765514,
+      "hash_inputs": [
+        117.37180868590434,
+        400
+      ],
+      "previous_state": 0
+    },
+    "PHASE1": {
+      "batch": 24,
+      "operations": 20000000,
+      "rows": [
+        {
+          "p": 1,
+          "layout": "PACKED_RW",
+          "median_ms": 8039.7378,
+          "iqr_ms": 1445.7995,
+          "throughput_mops": 2.4876433159300295,
+          "speedup": 1.0,
+          "karp_flatt": null
+        },
+        {
+          "p": 1,
+          "layout": "ASYMMETRIC_1W_MR",
+          "median_ms": 8774.7075,
+          "iqr_ms": 2010.9075000000003,
+          "throughput_mops": 2.2792782551441175,
+          "speedup": 1.0,
+          "karp_flatt": null
+        },
+        {
+          "p": 1,
+          "layout": "PADDED_BATCHED",
+          "median_ms": 3968.7416,
+          "iqr_ms": 141.31659999999965,
+          "throughput_mops": 5.039380744768065,
+          "speedup": 1.0,
+          "karp_flatt": null
+        },
+        {
+          "p": 2,
+          "layout": "PACKED_RW",
+          "median_ms": 4601.5808,
+          "iqr_ms": 3455.1152,
+          "throughput_mops": 4.346332460357971,
+          "speedup": 1.7471686686453491,
+          "karp_flatt": 0.14470917198319566
+        },
+        {
+          "p": 2,
+          "layout": "ASYMMETRIC_1W_MR",
+          "median_ms": 5563.7656,
+          "iqr_ms": 261.3625999999995,
+          "throughput_mops": 3.5946877416978174,
+          "speedup": 1.5771166743616951,
+          "karp_flatt": 0.2681369948798862
+        },
+        {
+          "p": 2,
+          "layout": "PADDED_BATCHED",
+          "median_ms": 3562.3889,
+          "iqr_ms": 253.0581000000002,
+          "throughput_mops": 5.614210172280742,
+          "speedup": 1.1140674730936873,
+          "karp_flatt": 0.7952234028035485
+        },
+        {
+          "p": 4,
+          "layout": "PACKED_RW",
+          "median_ms": 2668.5211,
+          "iqr_ms": 468.40250000000015,
+          "throughput_mops": 7.4947880307185875,
+          "speedup": 3.0128065316777897,
+          "karp_flatt": 0.10922191185554997
+        },
+        {
+          "p": 4,
+          "layout": "ASYMMETRIC_1W_MR",
+          "median_ms": 2048.0781,
+          "iqr_ms": 36.28489999999988,
+          "throughput_mops": 9.765252604380663,
+          "speedup": 4.284361763352677,
+          "karp_flatt": -0.02212400812220805
+        },
+        {
+          "p": 4,
+          "layout": "PADDED_BATCHED",
+          "median_ms": 974.5585,
+          "iqr_ms": 55.8614,
+          "throughput_mops": 20.52211334671033,
+          "speedup": 4.0723482479502255,
+          "karp_flatt": -0.005921910696663479
+        },
+        {
+          "p": 6,
+          "layout": "PACKED_RW",
+          "median_ms": 2325.4558,
+          "iqr_ms": 98.67900000000009,
+          "throughput_mops": 8.600464476684527,
+          "speedup": 3.4572739675378905,
+          "karp_flatt": 0.1470942746416432
+        },
+        {
+          "p": 6,
+          "layout": "ASYMMETRIC_1W_MR",
+          "median_ms": 1424.7931,
+          "iqr_ms": 16.576900000000023,
+          "throughput_mops": 14.037125811459923,
+          "speedup": 6.1585836568130485,
+          "karp_flatt": -0.005150004145437292
+        },
+        {
+          "p": 6,
+          "layout": "PADDED_BATCHED",
+          "median_ms": 692.4194,
+          "iqr_ms": 38.56149999999991,
+          "throughput_mops": 28.884228258191495,
+          "speedup": 5.731701913609006,
+          "karp_flatt": 0.009361899499831393
+        },
+        {
+          "p": 8,
+          "layout": "PACKED_RW",
+          "median_ms": 2059.4967,
+          "iqr_ms": 34.732899999999745,
+          "throughput_mops": 9.711110486363003,
+          "speedup": 3.9037391028594506,
+          "karp_flatt": 0.14990246856771167
+        },
+        {
+          "p": 8,
+          "layout": "ASYMMETRIC_1W_MR",
+          "median_ms": 1189.483,
+          "iqr_ms": 42.640499999999975,
+          "throughput_mops": 16.814027606951928,
+          "speedup": 7.3769087073964075,
+          "karp_flatt": 0.012066442100776564
+        },
+        {
+          "p": 8,
+          "layout": "PADDED_BATCHED",
+          "median_ms": 726.3115,
+          "iqr_ms": 59.349300000000085,
+          "throughput_mops": 27.536394508416844,
+          "speedup": 5.464241719978274,
+          "karp_flatt": 0.066294867874492
+        },
+        {
+          "p": 12,
+          "layout": "PACKED_RW",
+          "median_ms": 1672.469,
+          "iqr_ms": 46.26780000000008,
+          "throughput_mops": 11.958368137167266,
+          "speedup": 4.807107216934963,
+          "karp_flatt": 0.13602761794273713
+        },
+        {
+          "p": 12,
+          "layout": "ASYMMETRIC_1W_MR",
+          "median_ms": 938.7663,
+          "iqr_ms": 14.572099999999978,
+          "throughput_mops": 21.30455684231528,
+          "speedup": 9.34706273542201,
+          "karp_flatt": 0.025802342595569048
+        },
+        {
+          "p": 12,
+          "layout": "PADDED_BATCHED",
+          "median_ms": 699.1716,
+          "iqr_ms": 10.417699999999968,
+          "throughput_mops": 28.605280878113472,
+          "speedup": 5.676348410032673,
+          "karp_flatt": 0.10127592172701888
+        }
+      ],
+      "coherence_ratio": 3.3584498065767656,
+      "state": 11560459801384682008,
+      "hash_inputs": [
+        2325.4558,
+        692.4194
+      ],
+      "previous_state": 682365363735765514
+    }
+  },
+  "verify_hashes": {
+    "PHASE0": "VERIFY_HASH [PHASE0]: 09783FAED880220A (P_log=12, IN=0000000000000000)",
+    "PHASE1": "VERIFY_HASH [PHASE1]: A06F00F07DB78218 (P_log=12, IN=09783FAED880220A)"
+  },
+  "answers": {
+    "Q1": "A writer needs exclusive ownership of its cache line. Its stores invalidate shared copies held by readers, which must fetch the line again even though they never store. Packed writers additionally compete for exclusive ownership. With 64-byte lines only slots 0\u20137 share the writer line; readers beyond that line do not directly suffer its invalidations. Python loop costs and scheduling can also affect the observed ratio."
+  }
+}
